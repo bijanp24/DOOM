@@ -54,6 +54,11 @@
 "are you sure? this skill level\n"\
 "isn't even remotely fair.\n\n"PRESSYN
 
+#define DOOMPAC64   \
+"my 44 makes sure all your kids dont grow\n"\
+"all you too, fuck you too, die slow motherfucker.\n\n"PRESSYN
+
+
 #define SWSTRING	\
 "this is the shareware version of doom.\n\n"\
 "you need to order the entire trilogy.\n\n"PRESSKEY
